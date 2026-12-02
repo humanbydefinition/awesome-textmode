@@ -218,6 +218,10 @@
   - Browser extension to render live ASCII/textmode overlays on canvas and video elements.
   - By [humanbydefinition](https://github.com/humanbydefinition) - [MIT](https://github.com/humanbydefinition/textmode-browser-extension/blob/main/LICENSE).
 
+- [artgen ASCII art generator](https://artgen.net/en/tools/ascii-art-generator)
+  - Web tool that converts a photo into ASCII art (free with sign-in).
+  - By [Ziyu](https://github.com/ziyu) - Proprietary (free tier with sign-in).
+
 ### Desktop GUI
 
 - [Asemode](https://github.com/humanbydefinition/Asemode)
