@@ -184,6 +184,9 @@
 
 ### Web
 
+- [ASCII Art Generator](https://ascii-images.com/image-to-ascii)
+  - Browser-based image-to-ASCII converter with crop, character ramps, dithering, and plain-text or optional ANSI export.
+  - By [Itay Sagui](https://github.com/saguiitay) - Freeware.
 - [build.textmode.art](https://build.textmode.art)
   - Web-based editor to create textmode scenes from various media sources.
   - By [humanbydefinition](https://github.com/humanbydefinition)
