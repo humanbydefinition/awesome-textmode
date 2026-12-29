@@ -276,6 +276,9 @@
 - [automata.textmode.art](https://automata.textmode.art)
   - Rule-driven cellular automata simulation playground with textmode visualization.
   - By [humanbydefinition](https://github.com/humanbydefinition)
+- [Codebloom ASCII Flowers](https://codebloomgift.com/ascii-flowers)
+  - Free page of ASCII art flower bouquets (lilies, tulips, roses, sunflowers, a heart) to copy and paste as plain text, with tips for WhatsApp, Discord and Slack code blocks.
+  - By [Shoshin Labs](https://codebloomgift.com) - Free to copy.
 - [play.ertdfgcvb.xyz](https://play.ertdfgcvb.xyz)
   - Interactive platform for creating ASCII animations and graphics through a scripting interface.
   - By [ertdfgcvb](https://ertdfgcvb.xyz)
