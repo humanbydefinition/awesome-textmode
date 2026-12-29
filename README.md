@@ -286,4 +286,4 @@
 
 ## Contributing
 
-Contributions are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request.
+Contributions are welcome! This is a hand-curated list, so please read [CONTRIBUTING.md](CONTRIBUTING.md) before opening a pull request.

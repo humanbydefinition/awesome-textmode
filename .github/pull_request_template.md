@@ -1,17 +1,26 @@
+<!--
+Thanks for contributing to awesome-textmode!
+This is a hand-curated list, not an exhaustive directory. Please read
+CONTRIBUTING.md before opening a pull request. Meeting the formatting
+or scope rules does not guarantee inclusion.
+-->
+
 ## Summary
 
-Describe the change and why it belongs in `awesome-textmode`.
+**Affiliation:** Independent recommendation / Author or maintainer (keep one)
+
+**Why it belongs:** Briefly describe the resource and what makes it distinct from existing entries on the list.
 
 ## Checklist
 
 - [ ] I have read `CONTRIBUTING.md`.
-- [ ] The link is public and currently reachable.
-- [ ] The entry is directly relevant to textmode culture, tools, fonts, archives, or ecosystems.
-- [ ] The description is concise, factual, and ends with a period.
-- [ ] The entry is placed in the most relevant section.
-- [ ] The section remains alphabetized.
+- [ ] This resource is not already listed and adds distinct value beyond existing entries.
+- [ ] Core features work without sign-in, accounts, credits, or a subscription.
+- [ ] This is not a marketing page, copy-paste list, or SEO funnel for a separate paid product.
+- [ ] The link is public, reachable, and directly relevant to textmode culture, tools, fonts, archives, or ecosystems.
+- [ ] The entry matches the format, uses a concise factual description ending with a period, and is alphabetized in the right section.
 - [ ] If I added a new section, I also updated `Contents`.
 
-## Notes For Reviewers
+## Notes for Reviewers
 
-Add any context that helps explain why this resource is awesome.
+Add any extra context that helps with review, especially for newer or niche projects.
