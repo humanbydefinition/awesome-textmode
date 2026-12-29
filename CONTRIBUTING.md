@@ -2,35 +2,44 @@
 
 Thanks for helping improve `awesome-textmode`!
 
-## Scope
+`awesome-textmode` is a hand-curated list of resources for people exploring, creating, and preserving textmode art and culture. Indie projects, small experiments, niche tools, and historical finds are all welcome. Inclusion depends on craft, usefulness, and what a resource adds to the list, not on project size or popularity.
 
-This list is for resources that are directly useful to people exploring textmode culture in general.
+## What Fits
+
+This list focuses on resources directly relevant to textmode art, tooling, or culture.
 
 Good fits include:
 
 - Textmode libraries, plugins, and creative-coding frameworks.
-- Editors, renderers, viewers, and playgrounds.
+- Editors, renderers, viewers, converters, and playgrounds.
 - Pixel, ANSI, PETSCII, and other textmode-friendly font resources.
 - Scene archives, long-running groups, and historically important community hubs.
-- Public apps, showcases, and companion tools with a clear textmode connection.
+- Public apps, showcases, articles, and companion tools with a clear textmode connection.
 
-Usually not a fit:
+Strong submissions are:
 
-- Generic creative-coding tools with no meaningful textmode relevance.
-- Private, invite-only, unpublished, or placeholder projects.
-- Low-effort forks, abandoned experiments, or duplicate entries.
-- Marketing pages with no usable product, code, or documentation.
+- Publicly accessible and reachable.
+- Clearly documented so others can understand what the resource does and why it matters.
+- Distinct from existing entries in capability, approach, coverage, or community value.
+- Actively maintained, usable today, or historically notable (with historical status clearly noted).
 
-## Quality Bar
+### Self-Submissions
 
-Please only suggest items that are genuinely worth recommending.
+Built something yourself? You are welcome to submit it. Please disclose your affiliation in the pull request description (author or maintainer versus independent recommendation) and explain what makes your resource stand out from existing entries.
 
-Each submission should be:
+### Paid Resources
 
-- Publicly accessible.
-- Clearly relevant to textmode art, textmode tooling, or textmode culture.
-- Documented enough for someone else to understand why it matters.
-- Maintained, usable, or historically important in a way that is clearly called out.
+Independent, one-time-purchase textmode resources (such as pixel or charset fonts under `Fonts > Paid` in `README.md`) are welcome when the price and license are clearly labeled. Subscription SaaS tools, credit-based generators, and commercial upsell funnels are not accepted.
+
+## What Does Not Fit
+
+To keep the list focused and useful, the following are not accepted:
+
+- Marketing pages, copy-paste lists, blog utilities, or freebie pages hosted primarily as SEO or upsell funnels for an unrelated commercial site, shop, or product.
+- Account-gated, credit-gated, subscription, or freemium SaaS tools that require sign-in or payment for core features.
+- Generic or interchangeable entries in any category that do not add distinct capabilities, coverage, or community value beyond existing entries.
+- Generic creative-coding tools without clear textmode relevance.
+- Placeholder or unfinished projects without clear documentation, and private, invite-only, broken, or duplicate entries.
 
 ## Entry Format
 
@@ -74,5 +83,12 @@ Before opening a pull request, make sure that:
 In your pull request description, include:
 
 - What you added or changed.
-- Why it belongs in `awesome-textmode`.
-- Any context that helps with review, especially for newer or niche projects.
+- Your affiliation (independent recommendation, or author or maintainer of the resource).
+- Why it belongs in `awesome-textmode` and what makes it distinct from existing entries.
+- Any extra context that helps with review, especially for newer or niche projects.
+
+### Review & Editorial Discretion
+
+Because `awesome-textmode` is a hand-curated list rather than an exhaustive directory, meeting the formatting or scope rules above does not guarantee inclusion. Maintainers have final editorial discretion and may close clearly out-of-scope or promotional pull requests quickly.
+
+Not being included here is not a judgment on a project's worth. If you are unsure whether something fits before opening a pull request, feel free to open an issue and ask.
